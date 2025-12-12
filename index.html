@@ -1,0 +1,44 @@
+<html>
+<head>
+	<title>Motivational App</title>
+	<style>
+		*{font-size:40px;	text-align:center;	margin:auto;	font:family:Calibri}
+		body{background-color:beige;}
+		.lc{border:solid; border-radius: 20px; height:10%; padding-top:20px; width:80%;}
+	</style>
+
+</head>
+<body>
+<br/>
+	<h1> Motivational Quotes </h1>
+<br/>
+
+	<div class="lc">
+		<h2 id="msg"></h2>	 
+	</div><br/>
+	
+	<form onsubmit="show()">
+		<input type="submit" value="Motivate me" style="border-radius:10px; padding: 5px 10px; cursor:pointer;"/>
+	</form>
+	
+	<script>
+		function show()
+		{
+			event.preventDefault();
+
+			let msg = document.getElementById("msg")
+
+			let quotes = ["m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "m9"];
+		
+			let m = parseInt(Math.random() * quotes.length);
+
+			msg.innerHTML = quotes[m];
+
+		}
+
+	</script>	
+
+
+</body>
+
+</html>
